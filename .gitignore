@@ -1,0 +1,11 @@
+venv/
+ENV/
+
+__pycache__/
+*.py[cod]
+
+.log
+.pkl
+
+.vscode/
+.idea/
